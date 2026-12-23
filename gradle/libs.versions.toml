@@ -24,7 +24,7 @@ camerax = "1.5.3"
 # Pesa mucho menos y el dispositivo ya necesita Play Services para Play Integrity.
 mlkitBarcode = "18.3.1"
 mlkitFace = "17.1.0"
-mlkitTextRecognition = "19.0.1"
+mlkitTextRecognition = "19.0.2"
 junit = "4.13.2"
 androidxTestRunner = "1.6.2"
 androidxTestExtJunit = "1.2.1"
